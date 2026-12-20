@@ -1,2 +1,2 @@
-if getgenv().Test = true then
+if getgenv().Test == true then
   print("Test 1")
